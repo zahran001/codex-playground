@@ -1,6 +1,7 @@
 import React from "react";
 
 import Hero from "@/components/Hero";
+import GeneratorSection from "@/components/GeneratorSection";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import HowToUseSection from "@/components/HowToUseSection";
@@ -19,6 +20,7 @@ export default function LandingPage({ contributorsByRepo }: LandingPageProps) {
     <div className="flex flex-col min-h-screen items-stretch font-sans">
       <main>
         <Hero />
+        <GeneratorSection />
         <WhySection />
         <CompatibilitySection />
         <ExamplesSection contributorsByRepo={contributorsByRepo} />
